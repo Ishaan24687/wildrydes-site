@@ -1,0 +1,8 @@
+{
+  "name": "wildrydes-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp -R *.html *.ico robots.txt css js images fonts dist/"
+  }
+}
